@@ -1,6 +1,6 @@
 # Welcome to my site FYE 
 
-[about me]()
+[about me](README.md)
 
 
 
