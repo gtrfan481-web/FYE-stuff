@@ -1,4 +1,4 @@
-* Accounting
+Accounting
 this is not the fun but no that hard i enjoy this class sometimes 
 
 here are some of my notes 
