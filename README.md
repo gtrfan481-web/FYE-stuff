@@ -9,7 +9,7 @@ I went to Emmaus High School
 ![me playing baseball](IMG_7652.jpg)
 the picture above is of me playing baseball
 
-[get to know me essay](README.md)
+[get to know me essay](aboutme.md)
 
 
 
